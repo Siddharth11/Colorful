@@ -33,6 +33,9 @@ Inspired by the __[awesome](https://github.com/sindresorhus/awesome)__ list. Ple
 - [Distinct Colors](https://github.com/internalfx/distinct-colors) - Generate a palette of visually distinct colors.
 - [color2k](https://github.com/ricokahler/color2k) - A color parsing and manipulation lib.
 
+#### Desktop App
+- [Pik](https://actnow.dev/pik) - Native macOS color picker, palette manager, and contrast checker with instant HEX/RGB/HSL/OKLCH copy and floating Color Dock (15-day free trial, one-time purchase, beta).
+
 #### Web App
 - [Color Picker for Data](http://tristen.ca/hcl-picker/) - Hold chroma constant and pick your palette with ease.
 - [Colorbrewer2](http://colorbrewer2.org/) - Multi-hue and single-hue palettes for heat maps and data visualization.
