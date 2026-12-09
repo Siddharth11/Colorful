@@ -58,6 +58,7 @@ Inspired by the __[awesome](https://github.com/sindresorhus/awesome)__ list. Ple
 - [Palettable](http://www.palettable.io/) - Generate beautiful color palettes with no prior design knowledge.
 - [Colorgorical](http://vrl.cs.brown.edu/color) - Generate a palette with n colors.
 - [Color Library](http://colorlibrary.ch/) - Automated Color Separation.
+- [Play Color by Number](https://playcolorbynumber.com/) - Client-side OKLab perceptual color quantization, 62-color bead palette matcher, and vector puzzle generator.
 - [ColorFavs](http://www.colorfavs.com/) - Create and Discover Beautiful Color Palettes and Colors.
 - [Colormind](http://www.colormind.io/) - Colormind is a color scheme generator that uses deep learning.
 - [iColorpalette](https://icolorpalette.com) - Create, browse or export (aco, ase, svg, png, pdf) color palettes by color or themes.
