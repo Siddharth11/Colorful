@@ -81,6 +81,7 @@ with AI-Powered Palette Generator.
 - [Color Hex Palettes](http://www.color-hex.com/color-palettes/) - Discover the new color palettes.
 - [Color Palettes](http://colorpalettes.net/) - Decorate your house, flat, bedroom, kitchen, living room and wedding with color ideas.
 - [Design Seeds](http://www.design-seeds.com/) - Colors found in nature and the aesthetic of purposeful living.
+- [Everyone's Design](https://everyonesdesign.pages.dev/) - 76 real brand colour palettes with hex values, plus typography, component and radius tokens. Each palette is downloadable as CSS custom properties or JSON design tokens.
 - [Gradients](http://thewebrocks.com/demos/gradientsio/v2.html) - Curated gradients.
 - [Colour Names](http://colours.neilorangepeel.com/) - List of colour names in CSS.
 - [BrandColors](http://brandcolors.net/) - Official color codes for the world's biggest brands.
