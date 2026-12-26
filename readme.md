@@ -32,6 +32,7 @@ Inspired by the __[awesome](https://github.com/sindresorhus/awesome)__ list. Ple
 - [TinyColor](https://github.com/bgrins/TinyColor) - Fast, small color manipulation and conversion for JavaScript.
 - [Distinct Colors](https://github.com/internalfx/distinct-colors) - Generate a palette of visually distinct colors.
 - [color2k](https://github.com/ricokahler/color2k) - A color parsing and manipulation lib.
+- [oklch-contrast](https://github.com/sheydin/oklch-contrast) - Zero-dependency OKLCH color conversion, sRGB gamut clamping, and multi-background WCAG 2.2 contrast solver.
 
 #### Web App
 - [Color Picker for Data](http://tristen.ca/hcl-picker/) - Hold chroma constant and pick your palette with ease.
